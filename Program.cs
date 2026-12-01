@@ -7,23 +7,36 @@ namespace Calculator
     {
         static void Main(string[] args)
         {
-            decimal firstNumber = ReadNumber("Enter first number: ");
-            char selectedOperator = ReadOperator();
-            decimal secondNumber = ReadNumber("Enter second number: ");
-
-            Console.WriteLine($"First number: {firstNumber}");
-            Console.WriteLine($"Your operator choice: {selectedOperator}");
-            Console.WriteLine($"Second number: {secondNumber}");
-
-            decimal? result = Count(firstNumber, secondNumber, selectedOperator);
-
-            if (result.HasValue)
+            while (true)
             {
-                Console.WriteLine($"Result: {result}");
-            } 
-            else
-            {
-                Console.WriteLine("Operation failed.");
+                decimal firstNumber = ReadNumber("Enter first number: ");
+                char selectedOperator = ReadOperator();
+                decimal secondNumber = ReadNumber("Enter second number: ");
+
+                Console.WriteLine($"First number: {firstNumber}");
+                Console.WriteLine($"Your operator choice: {selectedOperator}");
+                Console.WriteLine($"Second number: {secondNumber}");
+
+                decimal? result = Count(firstNumber, secondNumber, selectedOperator);
+
+                if (result.HasValue)
+                {
+                    Console.WriteLine($"Result: {result}");
+                } 
+                else
+                {
+                    Console.WriteLine("Operation failed.");
+                }
+
+                Console.Write("Calculate again? (y/n): ");
+                string? response = Console.ReadLine();
+
+                if (response?.Trim().ToLower() != "y")
+                {
+                    break;
+                }
+
+                Console.WriteLine();
             }
         }
 
