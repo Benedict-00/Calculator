@@ -9,9 +9,22 @@ namespace Calculator
         {
             decimal firstNumber = ReadNumber("Enter first number: ");
             char selectedOperator = ReadOperator();
+            decimal secondNumber = ReadNumber("Enter second number: ");
 
             Console.WriteLine($"First number: {firstNumber}");
             Console.WriteLine($"Your operator choice: {selectedOperator}");
+            Console.WriteLine($"Second number: {secondNumber}");
+
+            decimal? result = Count(firstNumber, secondNumber, selectedOperator);
+
+            if (result.HasValue)
+            {
+                Console.WriteLine($"Result: {result}");
+            } 
+            else
+            {
+                Console.WriteLine("Operation failed.");
+            }
         }
 
         static decimal ReadNumber(string prompt)
@@ -41,6 +54,27 @@ namespace Calculator
                 }
 
                 Console.WriteLine("Operator not valid! Please provide input +, -, *, or /");
+            }
+        }
+
+        static decimal? Count(decimal a, decimal b, char selectedOperator)
+        {
+            switch (selectedOperator)
+            {
+                case '+':
+                    return a + b;
+                case '-':
+                    return a - b;
+                case '*':
+                    return a * b;
+                case '/':
+                    if (b == 0)
+                    {
+                        return null;
+                    }
+                    return a / b;
+                default:
+                    return null;
             }
         }
     }
