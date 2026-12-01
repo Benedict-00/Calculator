@@ -1,0 +1,15 @@
+/Users/faza/C#Course/Calculator/bin/Debug/net10.0/Calculator
+/Users/faza/C#Course/Calculator/bin/Debug/net10.0/Calculator.deps.json
+/Users/faza/C#Course/Calculator/bin/Debug/net10.0/Calculator.runtimeconfig.json
+/Users/faza/C#Course/Calculator/bin/Debug/net10.0/Calculator.dll
+/Users/faza/C#Course/Calculator/bin/Debug/net10.0/Calculator.pdb
+/Users/faza/C#Course/Calculator/obj/Debug/net10.0/Calculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/faza/C#Course/Calculator/obj/Debug/net10.0/Calculator.AssemblyInfoInputs.cache
+/Users/faza/C#Course/Calculator/obj/Debug/net10.0/Calculator.AssemblyInfo.cs
+/Users/faza/C#Course/Calculator/obj/Debug/net10.0/Calculator.csproj.CoreCompileInputs.cache
+/Users/faza/C#Course/Calculator/obj/Debug/net10.0/Calculator.sourcelink.json
+/Users/faza/C#Course/Calculator/obj/Debug/net10.0/Calculator.dll
+/Users/faza/C#Course/Calculator/obj/Debug/net10.0/refint/Calculator.dll
+/Users/faza/C#Course/Calculator/obj/Debug/net10.0/Calculator.pdb
+/Users/faza/C#Course/Calculator/obj/Debug/net10.0/Calculator.genruntimeconfig.cache
+/Users/faza/C#Course/Calculator/obj/Debug/net10.0/ref/Calculator.dll
